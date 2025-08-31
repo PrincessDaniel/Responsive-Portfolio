@@ -1,0 +1,370 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* font-face */
+
+/* Source Sans Pro Regular */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Source Sans Pro Italic */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Source Sans Pro Light */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Source Sans Pro Light Italic */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+/* Source Sans Pro ExtraLight */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* Source Sans Pro ExtraLight Italic */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+}
+
+/* Source Sans Pro Semibold */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-Semibold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+/* Source Sans Pro Semibold Italic */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-SemiboldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Source Sans Pro Bold */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Source Sans Pro Bold Italic */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* Source Sans Pro Black */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* Source Sans Pro Black Italic */
+@font-face {
+  font-family: 'Source Sans Pro';
+  src: url('/fonts/SourceSansPro-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+/* layout */
+html, 
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 400;
+    font-style: Regular;
+    color: #151515;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 59px;
+
+}
+
+
+footer {
+  width: 100%;
+  height: 105px;
+  top: 1662px;
+  background: #202020;
+  padding: 37px;
+}
+
+nav {
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 12px;
+  line-height: 1;
+  margin-right: 20px;
+  color: #090909;
+}
+
+nav a:first-child {
+  margin-right: 35px;
+}
+
+#logo-ctn {
+  display: flex;
+  margin: 0;
+  margin-left: 20px;
+  padding: 0;
+  gap: 4.21px;
+  align-items: center;
+}
+
+article {
+  margin: 0 0 41px 0;
+}
+
+.article-section {
+  margin-bottom: 27px;
+  padding: 34px 20px 0 20px;
+}
+
+.article-container {
+  margin: 32px 20px 1px 20px;
+}
+
+.about-content {
+  margin-top: 50px;
+  margin-bottom: 9px;
+}
+
+.description {
+    position: relative;
+    width: 100%;
+    height: 293px;
+    overflow: hidden;
+    z-index: 0;
+    padding: 87px 20px 25px 20px;
+}
+
+.description::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: #0000004F;
+    background: url("/images/journal-article-bg.png") no-repeat bottom/cover;
+    /* background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat; */
+    transform: scaleX(-1); /* flip horizontally */
+    z-index: -1;
+}
+/* typography */
+.special-letter-spacing {
+    letter-spacing: -3%;
+    color: #0E0E0E;
+}    
+
+.bold {
+  font-weight: 700;
+  font-style: Bold;
+}
+
+h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 13.55px;
+    line-height: 1.08;    
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 1.08;
+    color: #141414;
+    margin: 9px 0;
+}
+
+h3 {
+  font-size: 16px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1;
+    margin: 0;
+}
+
+footer p {
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: center;
+  color: #D7D7D7;
+}
+
+footer p:first-child {
+  line-height: 1.08;
+  color: #ECECEC;
+  margin-bottom: 3px;
+}
+
+.article-desc {
+  line-height: 125%;
+  color: #505050;
+}
+
+.desc-heading {
+    font-size: 32px;
+    margin: 8px 0;
+}
+
+.article-heading {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.recent-post {
+  text-align: center;
+  margin-bottom: 27px;
+}
+
+#desc-date {
+    font-size: 12px;
+    line-height: 100%;
+}
+
+.date {
+  font-size: 14.17px;
+  line-height: 1;
+  color: #000000;
+  margin: 0;
+}
+
+.white {
+  color: #ffffff;
+}
+
+/* Images */
+img {
+  height: 232px;
+  margin-bottom: 14px;
+  border-radius: 3px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.logo-img {
+    width: 23px;
+    height: 23px;
+    margin: 0;
+    padding: 0;
+}
+
+.about-image {
+  width: 182px;
+  height: 182px;
+  margin: 26px 20px 10px 20px;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.article-image {
+  height: 191px;
+  margin: 35px 0;
+  overflow: hidden;
+}
+
+.article-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 3px;
+  transform: scaleX(-1) scale(1.03);
+  object-fit: cover;
+  object-position: center 70%;
+}
+
+/* Buttons and links */
+button {
+  font-size: 16px;
+  background: none;
+  line-height: 1;
+  display: block;
+  margin: 0 auto 43px auto;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  border: none;
+  color: #000000;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  color: purple;
+  text-decoration: underline; /* only show underline on hover/focus */
+}
+
+
+/* Card-Type link styling */
+.card {
+    position: relative;
+    border: 2px solid #333333;
+    outline-offset: 2px;
+		transition: 0.2s;
+}
+
+.card a::after {
+    content: '';
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.card:hover {
+    box-shadow: rgba(0, 0, 0, 0.4) 0px 2px 4px, rgba(0, 0, 0, 0.3) 0px 7px 13px -3px, rgb(208,114,202) 0px -3px 0px inset;
+}
+
+.card:focus-within {
+    outline: 2px solid blue;
+}
