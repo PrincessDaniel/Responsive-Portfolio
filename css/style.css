@@ -118,9 +118,8 @@ header {
     justify-content: space-between;
     align-items: center;
     height: 59px;
-
+    padding: 0 20px;
 }
-
 
 footer {
   width: 100%;
@@ -135,7 +134,6 @@ nav {
   font-style: SemiBold;
   font-size: 12px;
   line-height: 1;
-  margin-right: 20px;
   color: #090909;
 }
 
@@ -146,7 +144,6 @@ nav a:first-child {
 #logo-ctn {
   display: flex;
   margin: 0;
-  margin-left: 20px;
   padding: 0;
   gap: 4.21px;
   align-items: center;
@@ -162,9 +159,14 @@ article {
 }
 
 .article-container {
-  margin: 32px 20px 1px 20px;
+  margin: 0 20px 1px 20px;
 }
 
+.article-container div img {
+  width: 100%;
+  display: block;
+}
+  
 .about-content {
   margin-top: 50px;
   margin-bottom: 9px;
@@ -191,6 +193,11 @@ article {
     transform: scaleX(-1); /* flip horizontally */
     z-index: -1;
 }
+
+.reveal {
+  display: none;
+}
+
 /* typography */
 .special-letter-spacing {
     letter-spacing: -3%;
@@ -248,19 +255,19 @@ footer p:first-child {
     margin: 8px 0;
 }
 
-.article-heading {
+.article-heading, about-heading {
   font-size: 32px;
   margin: 8px 0;
 }
 
 .recent-post {
   text-align: center;
-  margin-bottom: 27px;
+  margin-top: 50px;
+  margin-bottom: -7px;
 }
 
 #desc-date {
     font-size: 12px;
-    line-height: 100%;
 }
 
 .date {
@@ -275,12 +282,30 @@ footer p:first-child {
 }
 
 /* Images */
-img {
+.article-images {
   height: 232px;
   margin-bottom: 14px;
   border-radius: 3px;
   object-fit: cover;
   width: 100%;
+}
+
+.blog1-image {
+  background-image: url("/images/journal-blog1.png");
+}
+
+.blog2-image {
+  background-image: url("/images/journal-blog2.png");
+}
+
+.blog3-image {
+  background-image: url("/images/journal-blog3.png");
+}
+
+.article-images {
+  background-size: cover;
+  background-position: 50%;
+  background-repeat: no-repeat;
 }
 
 .logo-img {
@@ -302,13 +327,13 @@ img {
   object-fit: cover;
 }
 
-.article-image {
+.article-main-image {
   height: 191px;
   margin: 35px 0;
   overflow: hidden;
 }
 
-.article-image img {
+.article-main-image img {
   width: 100%;
   height: 100%;
   border-radius: 3px;
@@ -346,7 +371,6 @@ a:focus {
 /* Card-Type link styling */
 .card {
     position: relative;
-    border: 2px solid #333333;
     outline-offset: 2px;
 		transition: 0.2s;
 }
@@ -368,3 +392,173 @@ a:focus {
 .card:focus-within {
     outline: 2px solid blue;
 }
+
+/* Media Queries */
+
+@media(min-width: 798px) {
+  /* layout */
+  
+  header {
+    height: 83px;
+    padding: 0 53px;
+  }
+  
+  main {
+    background: #FAFAFA;
+  }
+  
+  .description {
+    height: 488px;
+    padding: 287px 53px 59.27px 53px;
+  }
+  
+  .description::before {
+    background-position: center 70%;
+  }
+  
+  .about-image {
+    margin: 0;
+    flex-shrink: 0;
+    width: 182px;
+    height: 182px;
+    margin-top: 20px;
+  }
+  
+  .about-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 33px;
+  }
+  
+  .article-container {
+    padding: 71px 0 23px 0;
+  }
+  
+  .article-container p, .article-container h2, .article-container h3 {
+    margin-left: 68px;
+    margin-right: 68px;
+  }
+  
+  .article-container {
+    margin-left: 53px;
+    margin-right: 53px;
+  }
+  
+  .article-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(309px, 1fr));
+    gap: 46px 26px;
+    padding: 53px 53px 0 53px;
+    margin: 0;
+  }
+  
+  .about-summary {
+    flex: 1;
+    margin-top: 40px;
+  }
+  
+ .about-summary p, .about-summary h2{
+    margin: 0;
+ }
+  
+  #logo-ctn {
+    gap: 6.4px;
+  }
+  
+  .responsive-text {
+    color: transparent; /* hides original */
+    position: relative;
+  }
+
+  .responsive-text::after {
+    content: "I'm excited to start a new learning journey as a Scrimba Bootcamp student! After several months of learning in the Frontend Developer Career path."; /* new text */
+    color: #505050;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  
+  .reveal {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* typography */
+   h1 {
+    font-size: 20.04px;
+  }
+  
+  h3 {
+    font-size: 24px;
+  }
+  
+  nav {
+    font-size: 16px;
+  }
+  
+  .desc-heading {
+    font-size: 40px;
+    margin: 9px 0 9.73px 0;
+  }
+  
+  #desc-date {
+    font-size: 16px;
+  }
+  
+  .article-heading {
+    font-size: 36px;
+    margin: 24px 0 27px 0;
+  }
+  
+  .about-heading {
+    font-size: 36px;
+    padding-bottom: 10px;
+  }
+  
+  .about-content {
+    margin-top: 35px;
+    margin-bottom: 9px;
+  }
+  
+  .about-content h3 {
+    font-size: 20px;
+  }
+  
+  .font-18 {
+    font-size: 18.29px;
+  }
+  
+  /* Images */
+  .logo-img {
+    width: 34.25px;
+    height: 34.25px;
+  }
+  
+  .article-main-image {
+    height: 488px;
+    padding: 0 -153px;
+  }
+  
+  .blog3-image {
+    background-image: url("/images/journal-blog3-new.png");
+  }
+  
+  .blog4-image {
+    background-image: url("/images/journal-blog4.png");
+  }
+  
+  .blog5-image {
+    background-image: url("/images/journal-blog5.png");
+  }
+  
+  .blog6-image {
+    background-image: url("/images/journal-blog3.png");
+  }
+  
+  /* Buttons and links */
+  button {
+    font-size: 14.17px;
+    margin-bottom: 51px;
+  }
+}
+
