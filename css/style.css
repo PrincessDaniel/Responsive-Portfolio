@@ -194,7 +194,7 @@ article {
     z-index: -1;
 }
 
-.reveal {
+.hidden {
   display: none;
 }
 
@@ -302,6 +302,18 @@ footer p:first-child {
   background-image: url("/images/journal-blog3.png");
 }
 
+.blog4-image {
+  background-image: url("/images/journal-blog4.png");
+}
+
+.blog5-image {
+  background-image: url("/images/journal-blog5.png");
+}
+
+.blog6-image {
+  background-image: url("/images/journal-blog3-new.png");
+}
+  
 .article-images {
   background-size: cover;
   background-position: 50%;
@@ -478,7 +490,20 @@ a:focus {
     top: 0;
   }
   
-  .reveal {
+  .responsive-heading {
+    color: transparent; /* hides original */
+    position: relative;
+  }
+  
+  .responsive-heading::after {
+    content: "Blog six"; /* new text */
+    color: #141414;
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+  
+  .hidden {
     display: flex;
     flex-direction: column;
   }
@@ -539,26 +564,15 @@ a:focus {
     padding: 0 -153px;
   }
   
-  .blog3-image {
-    background-image: url("/images/journal-blog3-new.png");
-  }
-  
-  .blog4-image {
-    background-image: url("/images/journal-blog4.png");
-  }
-  
-  .blog5-image {
-    background-image: url("/images/journal-blog5.png");
-  }
-  
-  .blog6-image {
-    background-image: url("/images/journal-blog3.png");
-  }
   
   /* Buttons and links */
   button {
     font-size: 14.17px;
     margin-bottom: 51px;
+  }
+  
+  #view-more {
+    display: none;
   }
 }
 
