@@ -9,18 +9,27 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- font awesome code snippet -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     </head>
     <body>
         <header>
-            <div id="logo-ctn">
+            <a href="/index.html" id="logo-ctn">
                 <img class="logo-img" src="/images/journal-logo.png" alt="My learning journal logo">
                 <h1 class="bold special-letter-spacing">My learning journal</h1>
-            </div>
-            <nav>
+            </a>
+            <nav id="nav-larger-screen">
                 <a href="/index.html">HOME</a>
                 <a href="/about.html">ABOUT ME</a>
             </nav>
+            <i id="nav-open" class="fa-solid fa-bars"></i>
+            <i id="nav-close" class="fa-solid fa-xmark"></i>
         </header>
+        <nav id="nav-mobile">
+            <a class="nav-items" href="/index.html">HOME</a>
+            <hr>
+            <a class="nav-items" href="/about.html">ABOUT ME</a>
+        </nav>
         <main>
             <section class="description white card">
                 <p class="date white" id="desc-date">AUGUST 21, 2025</p>
